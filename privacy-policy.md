@@ -12,8 +12,7 @@ For a better experience while using our Service, we may require you to provide u
 The app does use third party services that may collect information used to identify you. 
 
 
-
-### Face Data and Photo Processing
+### Face Data and Image Processing
 Our app does not collect, store, or share biometric face data. Images selected by the user may contain faces, but these images are only transmitted to Google’s Gemini AI (via Firebase AI) for the purpose of applying requested edits. These images are processed securely and are not stored or shared. The app does not perform facial recognition, identification, or biometric analysis. Images are only temporarily processed and are not retained after the editing request is complete.
 
 
