@@ -12,15 +12,9 @@ For a better experience while using our Service, we may require you to provide u
 The app does use third party services that may collect information used to identify you. 
 
 
+
 ### Face Data and Photo Processing
-Our application may process photos that contain faces in order to provide editing features (such as enhancements, filters, or background adjustments).
-Collection: We do not collect biometric identifiers or faceprints. The app only analyzes face regions within photos for the purpose of applying edits.
-Use: Face data is used exclusively to apply the requested photo editing effects. It is never used for identification, authentication, advertising, or tracking.
-Sharing: Face data is not shared with third parties.
-Storage & Retention:
-If processing occurs on-device, face data never leaves the user’s device.
-If processing occurs via cloud services, the photo is transmitted securely, processed, and then immediately deleted once the edited image is returned. No face data is stored persistently.
-Disclosure in Privacy Policy: This section describes the collection, use, disclosure, and retention of face data.
+Our app does not collect, store, or share biometric face data. Images selected by the user may contain faces, but these images are only transmitted to Google’s Gemini AI (via Firebase AI) for the purpose of applying requested edits. These images are processed securely and are not stored or shared. The app does not perform facial recognition, identification, or biometric analysis. Images are only temporarily processed and are not retained after the editing request is complete.
 
 
 ### Cookies  
